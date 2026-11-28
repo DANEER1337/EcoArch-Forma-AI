@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>EcoArch Assistant</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/workspace-touch.css">
+  <link rel="stylesheet" href="/journal.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#home" aria-label="EcoArch Assistant, главная"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="m4 10 12-6 12 6-12 6Z M4 16l12 6 12-6 M4 22l12 6 12-6"/></svg><span class="brand-name">EcoArch<span class="brand-assistant"> Assistant</span></span></a>
+    <nav class="top-links" aria-label="Разделы сайта">
+      <a id="homeLink" class="journal-link" href="#home" hidden>Главная</a>
+      <a id="archiveLink" class="journal-link archive-link" href="#archive" aria-label="Журнал обследований"><svg class="journal-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h12a1 1 0 0 1 1 1v12H5a2 2 0 0 1-2-2V4a1 1 0 0 1 1-1Z M3 14a2 2 0 0 1 2-2h12 M7 6h6"/></svg><span>Журнал<span class="journal-long"> обследований</span></span></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <p id="loadingCard" class="card-loading muted" role="status" hidden>Открываем карточку участка…</p>
+  <section id="home" aria-labelledby="welcomeTitle">
+    <div class="intro">
+      <div class="intro-copy">
+        <h1 id="welcomeTitle" tabindex="-1">Архитектурный<br><span>анализ участка</span></h1>
+        <p class="lead">Загрузите фото двора, улицы или сквера. ИИ поможет заметить препятствия и предложит, как улучшить участок. Проверьте выводы на месте и соберите отчёт в PDF.</p>
+        <a id="startSurvey" class="action-link start-survey" href="#work">Начать обследование</a>
+      </div>
+      <figure class="site-study">
+        <div class="study-image">
+          <img src="/hero-fieldwork.jpg" srcset="/hero-fieldwork-small.jpg 600w, /hero-fieldwork.jpg 1200w" sizes="(max-width: 38rem) calc(100vw - 1.5rem), (max-width: 82rem) 48vw, 620px" width="1200" height="800" alt="Архитектор сверяет план двора с дорожкой, которая ведёт к скамейке" fetchpriority="high">
+        </div>
+        <figcaption><strong>Удобно ли подойти к скамейке?</strong><span>Иллюстрация</span></figcaption>
+      </figure>
+    </div>
+    <section class="home-guide" aria-labelledby="guideTitle">
+      <h2 id="guideTitle">Как проходит обследование</h2>
+      <ol class="guide-steps">
+        <li><h3>Снимите участок</h3><p>Добавьте фото и опишите, что хотите улучшить.</p></li>
+        <li><h3>Изучите разбор</h3><p>Посмотрите предложения ИИ и задайте вопрос о вашем участке.</p></li>
+        <li><h3>Соберите отчёт</h3><p>Отметьте, что подтвердилось на месте, и скачайте PDF.</p></li>
+      </ol>
+    </section>
+  </section>
+  <div id="work" hidden>
+    <div class="work-masthead">
+      <h1 id="workTitle" class="work-heading" tabindex="-1">Карточка участка</h1>
+      <div class="workspace-state">
+        <p class="work-position"><span id="stepPosition">Шаг 1 из 3</span><span id="surveyState">Новое обследование</span></p>
+        <p id="saveState" class="feedback" role="status"></p>
+        <button id="saveAsCopy" type="button" class="secondary" hidden>Сохранить отдельной копией</button>
+      </div>
+    </div>
+    <nav id="surveyNavigation" class="survey-navigation" aria-label="Этапы обследования">
+      <a id="stageCapture" href="#captureTitle" aria-controls="capturePanel" aria-current="step"><span class="step-index" aria-hidden="true">1</span><span class="step-copy">Участок<small id="captureProgress">Без фото</small></span></a>
+      <a id="stageAnalyze" href="#analysisTitle" aria-controls="analysisPanel"><span class="step-index" aria-hidden="true">2</span><span class="step-copy">Разбор<span class="step-long"> с ИИ</span><small id="analysisProgress">Ожидает фото</small></span></a>
+      <a id="stageReview" href="#manualReview" aria-controls="reviewPanel"><span class="step-index" aria-hidden="true">3</span><span class="step-copy"><span class="step-long">Проверка и отчёт</span><span class="step-short">Отчёт</span><small id="reviewProgress">0 из 5 отмечено</small></span></a>
+    </nav>
+    <div class="workspace">
+      <section id="capturePanel" class="panel capture" aria-labelledby="captureTitle">
+        <div class="work-columns capture-columns">
+          <div class="media-column">
+            <h2 id="captureTitle" tabindex="-1">Фото участка</h2>
+            <div id="frame" class="frame">
+              <label id="empty" for="file">
+                <svg class="photo-symbol" aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M5 15V7h8m22 0h8v8m0 18v8h-8m-22 0H5v-8" stroke="currentColor" stroke-width="1.5"/><path d="M12 17h7l2-3h6l2 3h7v16H12z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="24" cy="24.5" r="4.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                <strong>Добавьте фото участка</strong><span>Снимите дорожку, вход или место отдыха так, чтобы было видно окружение.</span>
+              </label>
+              <img id="photo" alt="Фото обследуемого участка" hidden>
+              <video id="video" autoplay playsinline muted hidden></video>
+            </div>
+            <p id="studyCaption" class="study-caption" hidden>Учебная иллюстрация. Двор со скамейкой создан с помощью ИИ.</p>
+            <div class="actions photo-actions">
+              <label class="upload"><svg class="action-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V3m-4 4 4-4 4 4M4 15v5h16v-5"/></svg><span id="uploadCaption">Добавить фото</span><input id="file" type="file" aria-labelledby="uploadCaption" accept="image/*,.heic,.heif"></label>
+              <button id="camera" type="button" class="secondary"><svg class="action-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="3.5"/></svg>Камера</button>
+              <button id="take" type="button" hidden disabled>Сделать фото</button>
+              <button id="closeCamera" type="button" class="secondary" hidden>Закрыть</button>
+              <input id="nativeCamera" type="file" accept="image/*" capture="environment" hidden>
+            </div>
+            <fieldset class="photo-examples">
+              <legend>Попробовать на примере</legend>
+              <div class="sample-options">
+                <button id="example" class="sample-option secondary" type="button" data-sample="park"><img src="/park-thumbnail.jpg" width="64" height="48" loading="lazy" alt=""><span>Скамейки в сквере</span></button>
+                <button id="exampleYard" class="sample-option secondary" type="button" data-sample="yard"><img src="/courtyard-preview-small.jpg" width="64" height="48" loading="lazy" alt=""><span>Двор после дождя</span></button>
+                <button id="exampleBench" class="sample-option secondary" type="button" data-sample="bench"><img src="/bench-study-thumbnail.jpg" width="64" height="48" loading="lazy" alt=""><span>Двор со скамейкой<small>Учебная иллюстрация</small></span></button>
+              </div>
+            </fieldset>
+            <p id="photoStatus" class="feedback" role="status"></p>
+          </div>
+          <form id="context" novalidate>
+            <h2>Условия на месте</h2>
+            <label>Название участка<input id="title" required maxlength="120" aria-describedby="titleHint" placeholder="Например, двор у корпуса"></label>
+            <p id="titleHint" class="feedback" role="status"></p>
+            <div class="pair">
+              <label>Город<input id="city" value="Алматы" maxlength="80"></label>
+              <label>Освещённость<select id="sun"><option>Неизвестно</option><option>Солнце</option><option>Полутень</option><option>Тень</option></select></label>
+            </div>
+            <label>Условия и задача<textarea id="details" maxlength="1800" rows="3" placeholder="Например, после дождя остаются лужи. Нужно улучшить проход к скамейке."></textarea></label>
+          </form>
+        </div>
+        <div class="stage-actions stage-path">
+          <a id="captureManual" class="action-link manual-route" href="#manualReview">Проверить вручную</a>
+          <a id="captureNext" class="action-link stage-next" href="#analysisTitle" hidden>К разбору фото</a>
+        </div>
+      </section>
+      <section id="analysisPanel" class="panel analysis" aria-labelledby="analysisTitle" hidden>
+        <div class="work-columns analysis-columns">
+          <div class="analysis-settings">
+            <h2 id="analysisTitle" tabindex="-1">Разбор фотографии</h2>
+            <label for="topic">Что разобрать?</label>
+            <select id="topic">
+              <option value="general">Общий разбор</option>
+              <option value="materials">Материалы</option>
+              <option value="plants">Озеленение</option>
+              <option value="forms">Малые архитектурные формы</option>
+              <option value="custom">Свой вопрос</option>
+            </select>
+            <details id="customQuestion" class="custom-question"><summary>Написать свой вопрос</summary><label for="question" class="visually-hidden">Вопрос к фото</label><textarea id="question" rows="2" maxlength="700" placeholder="Что хотите узнать по этому фото?"></textarea></details>
+            <div class="assistant"><button id="analyze" type="button" aria-describedby="aiState" disabled>Разобрать фото</button><p id="aiState">Проверяем подключение…</p></div>
+            <p id="analysisStatus" class="feedback" role="status"></p>
+            <a id="replaceRejected" class="secondary action-link" href="#captureTitle" hidden>Вернуться к выбору фото</a>
+            <button id="readAnalysis" class="text-action" type="button" aria-controls="result" hidden>Перейти к выводам</button>
+            <p id="capacityStatus" class="history-note" role="status" hidden>Карточка заполнена. Продолжите обследование в новой карточке с теми же фото и условиями. Прежняя история останется в журнале.</p>
+            <button id="continueSurvey" type="button" class="secondary" hidden>Продолжить в новой карточке</button>
+              <details id="analysisSource" class="analysis-source" hidden><summary id="sourceTitle">Фото для разбора</summary><img id="analysisPhoto" alt="Текущее фото участка" loading="lazy"></details>
+          </div>
+          <div class="analysis-reading">
+            <h2 id="resultTitle" tabindex="-1">Выводы по участку</h2>
+            <div class="analysis-empty"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3h12l6 6v20H7zM18 3v7h7M11 16h10m-10 5h7"/></svg><p id="analysisEmptyHint">Здесь появятся наблюдения ИИ и предложения для проекта.</p></div>
+            <p id="analysisStale" class="history-note" hidden>Разбор относится к предыдущему фото или условиям.</p>
+            <div id="result" tabindex="0" aria-label="Результат ИИ-анализа" hidden></div>
+            <details id="followupPanel" class="followup" aria-label="Уточнение по разбору" hidden>
+              <summary id="followupSummary">Уточнить по разбору</summary>
+              <p id="followupHint" class="muted">Ответ опирается на текст разбора и условия участка. Новые детали проверяйте по новому снимку.</p>
+              <div id="followupEntries" class="followup-entries"></div>
+              <form id="followupForm" novalidate>
+                <label for="followupQuestion">Ваш вопрос</label>
+                <textarea id="followupQuestion" rows="2" maxlength="700" aria-describedby="followupHint" required placeholder="Например, какой материал проще обслуживать?"></textarea>
+                <button id="sendFollowup" type="submit" class="secondary">Спросить</button>
+              </form>
+              <p id="followupStatus" class="feedback" role="status"></p>
+            </details>
+            <details id="history" class="history" hidden><summary id="historyTitle">Предыдущие разборы</summary><div id="historyEntries"></div></details>
+          </div>
+        </div>
+        <div class="stage-actions stage-path">
+          <a id="analysisBack" class="stage-back" href="#captureTitle">К участку</a>
+          <a id="reviewNext" class="action-link stage-next" href="#manualReview">К проверке</a>
+        </div>
+      </section>
+      <section id="reviewPanel" class="panel review" aria-labelledby="reviewTitle" hidden>
+        <div id="manualReview" class="work-columns review-columns">
+          <div>
+            <div class="review-heading"><h2 id="reviewTitle" tabindex="-1">Проверка на месте</h2><span id="reviewCount" class="review-count">0 из 5</span></div>
+            <p class="muted">Отметьте то, что проверили сами.</p>
+            <div id="checks"></div>
+          </div>
+          <div class="review-notes">
+            <h2><label for="notes">Вывод проектировщика</label></h2>
+            <textarea id="notes" rows="5" maxlength="4000" placeholder="Что подтвердилось на месте? Какие замеры ещё нужны?"></textarea>
+            <details class="reference-notes">
+              <summary>Как проверять рекомендации</summary>
+              <p>Измерьте свободную ширину прохода и перепад на пути к входу. Если проход заливает, запишите, где и как долго стоит вода после дождя.</p>
+              <p>Для участка в Казахстане выберите документ по задаче. Перед проектированием уточните его действующую редакцию.</p>
+              <p><a href="https://adilet.zan.kz/rus/docs/V24R0177602" target="_blank" rel="noopener noreferrer">Алматы · содержание дворов и водоотвод</a></p>
+              <p><a href="https://www.gov.kz/uploads/2024/9/26/555e5fd98ecf4e00cdf403d1819917c1_original.6452675.pdf" target="_blank" rel="noopener noreferrer">Доступность подходов к зданиям · СП РК, раздел 4.3.1 (PDF)</a></p>
+              <p><a href="https://adilet.zan.kz/rus/docs/V2600038895" target="_blank" rel="noopener noreferrer">Казахстан · типовые правила благоустройства</a></p>
+            </details>
+          </div>
+        </div>
+        <div class="report-actions">
+          <p class="muted">PDF доступен и в черновике.</p>
+          <a id="reviewBack" class="stage-back" href="#analysisTitle">К разбору</a>
+          <button id="save" type="button" class="secondary">Завершить обследование</button>
+          <button id="report" type="button">Скачать PDF</button>
+        </div>
+        <p id="reportStatus" class="feedback" role="status"></p>
+      </section>
+    </div>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="archive" aria-labelledby="archiveTitle" hidden>
+    <a id="workLink" class="return-to-card" href="#work" hidden><span aria-hidden="true">←</span><span id="workLinkLabel">Вернуться к участку</span></a>
+    <div class="archivehead">
+      <div><h1 id="archiveTitle" tabindex="-1">Журнал обследований</h1><p class="muted">Выберите участок, чтобы открыть его фото и условия. Разбор и отчёт находятся в той же карточке.</p></div>
+      <button id="fresh" type="button">Новая карточка</button>
+    </div>
+    <div class="journal-filters">
+      <label for="recordSearch">Поиск в журнале<input id="recordSearch" type="search" maxlength="200" placeholder="Название или город" autocomplete="off" aria-controls="records" aria-describedby="recordCount"></label>
+      <label for="recordFilter">Показать<select id="recordFilter" aria-controls="records"><option value="all">Все обследования</option><option value="draft">Черновики и правки</option><option value="complete">Завершённые</option></select></label>
+    </div>
+    <div class="journal-results"><p id="recordCount" class="muted" role="status" aria-live="polite">Загружаем записи…</p><button id="clearRecordFilters" type="button" class="text-action" hidden>Сбросить фильтры</button></div>
+    <p id="localFilterHint" class="muted" hidden></p>
+    <p id="journalConnection" class="feedback" role="status"></p>
+    <p id="journalState" class="feedback" role="status"></p>
+    <div id="records"></div>
+    <details class="journal-backup">
+      <summary>Сохранение и восстановление</summary>
+      <p class="muted">В файл попадут карточки из общего журнала. Правки, которые ещё хранятся только на этом устройстве, в копию не входят.</p>
+      <div id="journalTools" class="actions journal-actions" role="group" aria-label="Сохранение журнала">
+        <a id="backup" class="secondary action-link" href="/api/surveys/backup" download="ecoarch-backup.json">Скачать сохранение</a>
+        <label class="upload secondary">Восстановить<input id="restore" type="file" accept=".json,application/json"></label>
+      </div>
+    </details>
+    <button id="importLegacy" type="button" class="secondary" hidden>Перенести прежние записи с этого устройства</button>
+  </section>
+</main>
+<footer class="wrap"><span>EcoArch Assistant</span><span>Forma AI · Городская среда</span></footer>
+<dialog id="confirmAction" aria-labelledby="confirmTitle" aria-describedby="confirmMessage">
+  <form method="dialog">
+    <h2 id="confirmTitle"></h2>
+    <p id="confirmMessage"></p>
+    <div class="confirm-actions">
+      <button id="confirmCancel" type="submit" value="cancel" class="secondary" autofocus>Отмена</button>
+      <button id="confirmAccept" type="submit" value="accept"></button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>

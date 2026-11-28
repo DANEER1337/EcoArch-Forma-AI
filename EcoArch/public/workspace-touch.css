@@ -1,0 +1,97 @@
+.work-masthead .work-heading {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+#stepPosition,
+#readAnalysis {
+  display: none;
+}
+
+.stage-path {
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .625rem 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.stage-path:has(#captureNext[hidden]) { justify-content: flex-end; }
+.stage-path .stage-next { width: auto; }
+.report-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-areas: "back hint hint" "back save pdf";
+  gap: .5rem .875rem;
+}
+.report-actions > p { grid-area: hint; text-align: right; }
+#reviewBack { grid-area: back; justify-self: start; }
+#save { grid-area: save; }
+#report { grid-area: pdf; }
+
+@media (max-width: 44rem) {
+  .work-masthead .work-heading {
+    font-size: clamp(1.55rem, 5.5vw, 2.15rem);
+    line-height: 1.17;
+  }
+
+  .work-position {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .25rem .7rem;
+  }
+
+  #stepPosition {
+    display: inline;
+    padding-inline-end: .7rem;
+    border-inline-end: 1px solid var(--line);
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+
+  #readAnalysis:not([hidden]) {
+    display: inline-flex;
+    margin-top: .25rem;
+    padding-inline: 0;
+  }
+
+  .analysis-empty {
+    min-height: 7rem;
+  }
+
+  .photo-actions {
+    gap: .75rem;
+    margin-bottom: .375rem;
+  }
+
+  .photo-actions > :is(.upload, button),
+  .workspace :is(.stage-next, #save, #report) {
+    min-height: 3rem;
+  }
+
+  .workspace .check select {
+    font-size: 1rem;
+  }
+  .stage-back, .manual-route { min-height: 3rem; }
+}
+
+@media (max-width: 30rem) {
+  .report-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "back hint" "save pdf";
+  }
+}
+@media (max-width: 26rem) {
+  .report-actions {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "back hint" "save save" "pdf pdf";
+  }
+  .stage-path:has(#captureManual) { gap: .5rem; }
+  #captureManual, #captureNext { flex: 1 1 8.5rem; }
+  #captureNext { padding-inline: .625rem; }
+  #captureNext::after { margin-inline-start: .45rem; }
+  #captureManual.secondary { padding-inline: .25rem; }
+}
