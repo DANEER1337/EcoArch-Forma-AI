@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-21T15:03:16.195Z",
+  "title": "Design System: EcoArch Assistant",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Drawing ink",
+        "canonical": "#25241f",
+        "tonalRamp": [
+          "oklch(15% 0.0020 97.70)",
+          "oklch(26% 0.0052 97.70)",
+          "oklch(37% 0.0083 97.70)",
+          "oklch(49% 0.0092 97.70)",
+          "oklch(61% 0.0092 97.70)",
+          "oklch(73% 0.0089 97.70)",
+          "oklch(84% 0.0055 97.70)",
+          "oklch(95% 0.0021 97.70)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted ink",
+        "canonical": "#696459",
+        "tonalRamp": [
+          "oklch(15% 0.0040 86.46)",
+          "oklch(26% 0.0102 86.46)",
+          "oklch(37% 0.0164 86.46)",
+          "oklch(49% 0.0181 86.46)",
+          "oklch(61% 0.0181 86.46)",
+          "oklch(73% 0.0175 86.46)",
+          "oklch(84% 0.0109 86.46)",
+          "oklch(95% 0.0042 86.46)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Divider line",
+        "canonical": "#c7c1b4",
+        "tonalRamp": [
+          "oklch(15% 0.0042 86.16)",
+          "oklch(26% 0.0108 86.16)",
+          "oklch(37% 0.0173 86.16)",
+          "oklch(49% 0.0191 86.16)",
+          "oklch(61% 0.0191 86.16)",
+          "oklch(73% 0.0185 86.16)",
+          "oklch(84% 0.0115 86.16)",
+          "oklch(95% 0.0045 86.16)"
+        ]
+      },
+      "control-line": {
+        "role": "neutral",
+        "displayName": "Control outline",
+        "canonical": "#8c8679",
+        "tonalRamp": [
+          "oklch(15% 0.0045 86.17)",
+          "oklch(26% 0.0115 86.17)",
+          "oklch(37% 0.0185 86.17)",
+          "oklch(49% 0.0204 86.17)",
+          "oklch(61% 0.0204 86.17)",
+          "oklch(73% 0.0197 86.17)",
+          "oklch(84% 0.0122 86.17)",
+          "oklch(95% 0.0048 86.17)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Survey amber",
+        "canonical": "#efb63d",
+        "tonalRamp": [
+          "oklch(15% 0.0320 82.15)",
+          "oklch(26% 0.0824 82.15)",
+          "oklch(37% 0.1328 82.15)",
+          "oklch(49% 0.1465 82.15)",
+          "oklch(61% 0.1465 82.15)",
+          "oklch(73% 0.1416 82.15)",
+          "oklch(84% 0.0879 82.15)",
+          "oklch(95% 0.0342 82.15)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Survey amber hover",
+        "canonical": "#e3a727",
+        "tonalRamp": [
+          "oklch(15% 0.0324 80.60)",
+          "oklch(26% 0.0834 80.60)",
+          "oklch(37% 0.1344 80.60)",
+          "oklch(49% 0.1483 80.60)",
+          "oklch(61% 0.1483 80.60)",
+          "oklch(73% 0.1434 80.60)",
+          "oklch(84% 0.0890 80.60)",
+          "oklch(95% 0.0346 80.60)"
+        ]
+      },
+      "accent-active": {
+        "role": "primary",
+        "displayName": "Survey amber pressed",
+        "canonical": "#d49a1f",
+        "tonalRamp": [
+          "oklch(15% 0.0311 79.91)",
+          "oklch(26% 0.0801 79.91)",
+          "oklch(37% 0.1290 79.91)",
+          "oklch(49% 0.1423 79.91)",
+          "oklch(61% 0.1423 79.91)",
+          "oklch(73% 0.1376 79.91)",
+          "oklch(84% 0.0854 79.91)",
+          "oklch(95% 0.0332 79.91)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f1eee6",
+        "tonalRamp": [
+          "oklch(15% 0.0024 89.72)",
+          "oklch(26% 0.0063 89.72)",
+          "oklch(37% 0.0101 89.72)",
+          "oklch(49% 0.0111 89.72)",
+          "oklch(61% 0.0111 89.72)",
+          "oklch(73% 0.0108 89.72)",
+          "oklch(84% 0.0067 89.72)",
+          "oklch(95% 0.0026 89.72)"
+        ]
+      },
+      "source": {
+        "role": "neutral",
+        "displayName": "Source ivory",
+        "canonical": "#f8f5ed",
+        "tonalRamp": [
+          "oklch(15% 0.0024 89.72)",
+          "oklch(26% 0.0062 89.72)",
+          "oklch(37% 0.0100 89.72)",
+          "oklch(49% 0.0111 89.72)",
+          "oklch(61% 0.0111 89.72)",
+          "oklch(73% 0.0107 89.72)",
+          "oklch(84% 0.0066 89.72)",
+          "oklch(95% 0.0026 89.72)"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Warm wash",
+        "canonical": "#ede7d9",
+        "tonalRamp": [
+          "oklch(15% 0.0043 87.52)",
+          "oklch(26% 0.0111 87.52)",
+          "oklch(37% 0.0179 87.52)",
+          "oklch(49% 0.0198 87.52)",
+          "oklch(61% 0.0198 87.52)",
+          "oklch(73% 0.0191 87.52)",
+          "oklch(84% 0.0119 87.52)",
+          "oklch(95% 0.0046 87.52)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Report white",
+        "canonical": "#fffdf7",
+        "tonalRamp": [
+          "oklch(15% 0.0018 91.48)",
+          "oklch(26% 0.0046 91.48)",
+          "oklch(37% 0.0074 91.48)",
+          "oklch(49% 0.0082 91.48)",
+          "oklch(61% 0.0082 91.48)",
+          "oklch(73% 0.0079 91.48)",
+          "oklch(84% 0.0049 91.48)",
+          "oklch(95% 0.0019 91.48)"
+        ]
+      },
+      "error": {
+        "role": "semantic",
+        "displayName": "Error ink",
+        "canonical": "#a33025",
+        "tonalRamp": [
+          "oklch(15% 0.0334 29.30)",
+          "oklch(26% 0.0860 29.30)",
+          "oklch(37% 0.1385 29.30)",
+          "oklch(49% 0.1529 29.30)",
+          "oklch(61% 0.1529 29.30)",
+          "oklch(73% 0.1478 29.30)",
+          "oklch(84% 0.0917 29.30)",
+          "oklch(95% 0.0357 29.30)"
+        ]
+      },
+      "error-wash": {
+        "role": "semantic",
+        "displayName": "Error wash",
+        "canonical": "#fcece5",
+        "tonalRamp": [
+          "oklch(15% 0.0043 45.26)",
+          "oklch(26% 0.0112 45.26)",
+          "oklch(37% 0.0180 45.26)",
+          "oklch(49% 0.0198 45.26)",
+          "oklch(61% 0.0198 45.26)",
+          "oklch(73% 0.0192 45.26)",
+          "oklch(84% 0.0119 45.26)",
+          "oklch(95% 0.0046 45.26)"
+        ]
+      },
+      "warning": {
+        "role": "semantic",
+        "displayName": "Warning ink",
+        "canonical": "#775418",
+        "tonalRamp": [
+          "oklch(15% 0.0191 76.53)",
+          "oklch(26% 0.0491 76.53)",
+          "oklch(37% 0.0791 76.53)",
+          "oklch(49% 0.0873 76.53)",
+          "oklch(61% 0.0873 76.53)",
+          "oklch(73% 0.0844 76.53)",
+          "oklch(84% 0.0524 76.53)",
+          "oklch(95% 0.0204 76.53)"
+        ]
+      },
+      "warning-wash": {
+        "role": "semantic",
+        "displayName": "Warning wash",
+        "canonical": "#fff1cd",
+        "tonalRamp": [
+          "oklch(15% 0.0108 89.29)",
+          "oklch(26% 0.0277 89.29)",
+          "oklch(37% 0.0446 89.29)",
+          "oklch(49% 0.0492 89.29)",
+          "oklch(61% 0.0492 89.29)",
+          "oklch(73% 0.0475 89.29)",
+          "oklch(84% 0.0295 89.29)",
+          "oklch(95% 0.0115 89.29)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Focus amber",
+        "canonical": "#8f5d00",
+        "tonalRamp": [
+          "oklch(15% 0.0243 72.92)",
+          "oklch(26% 0.0624 72.92)",
+          "oklch(37% 0.1005 72.92)",
+          "oklch(49% 0.1109 72.92)",
+          "oklch(61% 0.1109 72.92)",
+          "oklch(73% 0.1072 72.92)",
+          "oklch(84% 0.0665 72.92)",
+          "oklch(95% 0.0259 72.92)"
+        ]
+      },
+      "success": {
+        "role": "semantic",
+        "displayName": "Confirmation olive",
+        "canonical": "#46523c",
+        "tonalRamp": [
+          "oklch(15% 0.0084 131.19)",
+          "oklch(26% 0.0216 131.19)",
+          "oklch(37% 0.0348 131.19)",
+          "oklch(49% 0.0384 131.19)",
+          "oklch(61% 0.0384 131.19)",
+          "oklch(73% 0.0372 131.19)",
+          "oklch(84% 0.0231 131.19)",
+          "oklch(95% 0.0090 131.19)"
+        ]
+      },
+      "ink-hover": {
+        "role": "neutral",
+        "displayName": "Drawing ink hover",
+        "canonical": "#474338",
+        "tonalRamp": [
+          "oklch(15% 0.0041 90.40)",
+          "oklch(26% 0.0106 90.40)",
+          "oklch(37% 0.0170 90.40)",
+          "oklch(49% 0.0188 90.40)",
+          "oklch(61% 0.0188 90.40)",
+          "oklch(73% 0.0182 90.40)",
+          "oklch(84% 0.0113 90.40)",
+          "oklch(95% 0.0044 90.40)"
+        ]
+      },
+      "secondary-active": {
+        "role": "neutral",
+        "displayName": "Warm wash pressed",
+        "canonical": "#dfd6c5",
+        "tonalRamp": [
+          "oklch(15% 0.0055 83.41)",
+          "oklch(26% 0.0140 83.41)",
+          "oklch(37% 0.0226 83.41)",
+          "oklch(49% 0.0250 83.41)",
+          "oklch(61% 0.0250 83.41)",
+          "oklch(73% 0.0241 83.41)",
+          "oklch(84% 0.0150 83.41)",
+          "oklch(95% 0.0058 83.41)"
+        ]
+      },
+      "disabled-text": {
+        "role": "neutral",
+        "displayName": "Disabled text",
+        "canonical": "#797366",
+        "tonalRamp": [
+          "oklch(15% 0.0046 86.17)",
+          "oklch(26% 0.0118 86.17)",
+          "oklch(37% 0.0189 86.17)",
+          "oklch(49% 0.0209 86.17)",
+          "oklch(61% 0.0209 86.17)",
+          "oklch(73% 0.0202 86.17)",
+          "oklch(84% 0.0125 86.17)",
+          "oklch(95% 0.0049 86.17)"
+        ]
+      },
+      "disabled-fill": {
+        "role": "neutral",
+        "displayName": "Disabled fill",
+        "canonical": "#e6e1d6",
+        "tonalRamp": [
+          "oklch(15% 0.0034 86.43)",
+          "oklch(26% 0.0089 86.43)",
+          "oklch(37% 0.0143 86.43)",
+          "oklch(49% 0.0157 86.43)",
+          "oklch(61% 0.0157 86.43)",
+          "oklch(73% 0.0152 86.43)",
+          "oklch(84% 0.0094 86.43)",
+          "oklch(95% 0.0037 86.43)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Two-line introductory heading; the emphasized line uses weight 650."
+      },
+      "headline": {
+        "displayName": "Panel heading",
+        "purpose": "Dark strips above the source and report panels."
+      },
+      "title": {
+        "displayName": "Report title",
+        "purpose": "Analysis subsection headings."
+      },
+      "body": {
+        "displayName": "Body and field text",
+        "purpose": "General reading and editable text. Analysis prose uses line-height 1.7."
+      },
+      "label": {
+        "displayName": "Field label",
+        "purpose": "Labels above inputs and selects."
+      },
+      "button": {
+        "displayName": "Action label",
+        "purpose": "Compact action text."
+      },
+      "helper": {
+        "displayName": "Helper text",
+        "purpose": "Instructions, feedback, and muted explanations."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "motion",
+        "value": "160ms",
+        "purpose": "Background, color, border, chevron, and small action state transitions."
+      },
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Shared state easing."
+      },
+      {
+        "name": "result-in",
+        "value": "180ms cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Single analysis reveal, opacity .7 to 1 and translateY(4px) to translateY(0)."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none !important; transition-duration: 0ms !important; scroll-behavior: auto !important;",
+        "purpose": "Applied when prefers-reduced-motion is reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "64rem"
+      },
+      {
+        "name": "stacked-workspace",
+        "value": "52rem"
+      },
+      {
+        "name": "single-column-intro",
+        "value": "38rem"
+      },
+      {
+        "name": "compact-phone",
+        "value": "30rem"
+      },
+      {
+        "name": "narrow-phone",
+        "value": "22rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Amber action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "General primary action, including photo analysis.",
+      "html": "<button class=\"ds-primary\" type=\"button\">Разобрать фото</button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.625rem 1rem;border:1px solid var(--ink,#25241f);border-radius:2px;font-family:\"Golos Text\",system-ui,sans-serif;font-size:.875rem;font-weight:600;line-height:1.4;text-align:center;text-decoration:none;cursor:pointer;transition:background-color var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1)),color var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1)),transform var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1));color:var(--ink,#25241f);background:var(--accent,#efb63d);}.ds-primary:hover:not(:disabled){background:var(--accent-hover,#e3a727);}.ds-primary:active:not(:disabled){background:var(--accent-active,#d49a1f);transform:translateY(1px);}.ds-primary:focus-visible{outline:3px solid var(--focus,#8f5d00);outline-offset:3px;}.ds-primary:disabled{color:var(--disabled-text,#797366);background:var(--disabled-fill,#e6e1d6);border-color:var(--line,#c7c1b4);cursor:default;}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:0ms!important;}}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Camera, new record, and supporting survey actions.",
+      "html": "<button class=\"ds-secondary\" type=\"button\">Камера</button>",
+      "css": ".ds-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.625rem 1rem;border:1px solid var(--ink,#25241f);border-radius:2px;font-family:\"Golos Text\",system-ui,sans-serif;font-size:.875rem;font-weight:600;line-height:1.4;text-align:center;text-decoration:none;cursor:pointer;transition:background-color var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1)),color var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1)),transform var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1));color:var(--ink,#25241f);background:transparent;border-color:var(--control-line,#8c8679);}.ds-secondary:hover:not(:disabled){background:var(--wash,#ede7d9);}.ds-secondary:active:not(:disabled){background:var(--secondary-active,#dfd6c5);transform:translateY(1px);}.ds-secondary:focus-visible{outline:3px solid var(--focus,#8f5d00);outline-offset:3px;}.ds-secondary:disabled{color:var(--disabled-text,#797366);background:var(--disabled-fill,#e6e1d6);border-color:var(--line,#c7c1b4);cursor:default;}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:0ms!important;}}"
+    },
+    {
+      "name": "Ink action",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Dark treatment used for PDF download and photo upload.",
+      "html": "<button class=\"ds-ink-action\" type=\"button\">Скачать PDF</button>",
+      "css": ".ds-ink-action{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.625rem 1rem;border:1px solid var(--ink,#25241f);border-radius:2px;font-family:\"Golos Text\",system-ui,sans-serif;font-size:.875rem;font-weight:600;line-height:1.4;text-align:center;text-decoration:none;cursor:pointer;transition:background-color var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1)),color var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1)),transform var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1));color:var(--white,#fffdf7);background:var(--ink,#25241f);}.ds-ink-action:hover:not(:disabled){background:var(--ink-hover,#474338);}.ds-ink-action:active:not(:disabled){transform:translateY(1px);}.ds-ink-action:focus-visible{outline:3px solid var(--focus,#8f5d00);outline-offset:3px;}.ds-ink-action:disabled{color:var(--disabled-text,#797366);background:var(--disabled-fill,#e6e1d6);border-color:var(--line,#c7c1b4);cursor:default;}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:0ms!important;}}"
+    },
+    {
+      "name": "Labeled field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Source conditions, site name, and other editable survey text.",
+      "html": "<label class=\"ds-label\">Название участка<input class=\"ds-field\" type=\"text\" placeholder=\"Например, двор у корпуса\"></label>",
+      "css": ".ds-label{display:block;font-family:\"Golos Text\",system-ui,sans-serif;color:var(--ink,#25241f);font-size:.875rem;font-weight:600;line-height:1.5;}.ds-field{display:block;width:100%;min-width:0;min-height:2.875rem;margin-top:.375rem;padding:.625rem .75rem;border:1px solid var(--control-line,#8c8679);border-radius:2px;background-color:var(--white,#fffdf7);color:var(--ink,#25241f);caret-color:var(--focus,#8f5d00);font-family:\"Golos Text\",system-ui,sans-serif;font-size:1rem;font-weight:400;line-height:1.5;transition:border-color var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1));}.ds-field:hover:not(:disabled){border-color:var(--ink,#25241f);}.ds-field::placeholder{color:#797164;opacity:1;}.ds-field:disabled{color:var(--muted,#696459);background-color:var(--paper,#f1eee6);cursor:default;}.ds-field:focus-visible{outline:3px solid var(--focus,#8f5d00);outline-offset:3px;}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:0ms!important;}}"
+    },
+    {
+      "name": "Header navigation",
+      "kind": "nav",
+      "description": "Compact brand bar and journal access, shown without an icon-specific dependency.",
+      "html": "<nav class=\"ds-header\" aria-label=\"Основная навигация\"><a class=\"ds-brand\" href=\"#home\">EcoArch<span class=\"ds-assistant\"> Assistant</span></a><a class=\"ds-journal\" href=\"#archive\">Журнал обследований</a></nav>",
+      "css": ".ds-header{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:4.5rem;background:var(--white,#fffdf7);border-bottom:1px solid var(--ink,#25241f);font-family:\"Golos Text\",system-ui,sans-serif;}.ds-brand{display:inline-flex;align-items:center;color:var(--ink,#25241f);font-size:1.375rem;font-weight:700;letter-spacing:-.035em;text-decoration:none;}.ds-assistant{font-weight:400;letter-spacing:-.025em;}.ds-journal{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--ink,#25241f);font-size:.875rem;font-weight:500;text-decoration:none;}.ds-brand:hover,.ds-journal:hover{text-decoration-thickness:2px;}.ds-brand:focus-visible{outline:3px solid var(--focus,#8f5d00);outline-offset:3px;}.ds-journal:focus-visible{outline:3px solid var(--focus,#8f5d00);outline-offset:3px;}@media(max-width:52rem){.ds-header{min-height:4rem;}}@media(max-width:38rem){.ds-assistant{display:none;}}@media(max-width:30rem){.ds-header{gap:.75rem;}.ds-brand{font-size:1.25rem;}.ds-journal{font-size:.75rem;}}"
+    },
+    {
+      "name": "Framed source panel",
+      "kind": "card",
+      "refersTo": "source-panel",
+      "description": "Warm source panel with an edge-to-edge ink title strip.",
+      "html": "<section class=\"ds-workspace\"><div class=\"ds-source\"><h2 class=\"ds-panel-heading\">Фото и условия</h2><p class=\"ds-panel-copy\">Название участка, фото и условия обследования.</p></div></section>",
+      "css": ".ds-workspace{border:1px solid var(--ink,#25241f);background:var(--white,#fffdf7);color:var(--ink,#25241f);font-family:\"Golos Text\",system-ui,sans-serif;}.ds-source{min-width:0;padding:1.5rem;background:var(--source,#f8f5ed);}.ds-panel-heading{margin:-1.5rem -1.5rem 1.5rem;padding:.75rem 1.5rem;color:var(--white,#fffdf7);background:var(--ink,#25241f);font-size:1.125rem;font-weight:600;line-height:1.4;letter-spacing:-.02em;}.ds-panel-copy{margin:0;font-size:1rem;line-height:1.5;}@media(max-width:30rem){.ds-source{padding:1.125rem;}.ds-panel-heading{margin:-1.125rem -1.125rem 1.25rem;padding:.75rem 1.125rem;}}"
+    },
+    {
+      "name": "Work disclosure",
+      "kind": "custom",
+      "description": "Native disclosure for on-site checks, follow-up, history, and backup tools.",
+      "html": "<details class=\"ds-disclosure\"><summary>Проверка на месте и ваши выводы</summary><p>Отметьте, что проверили на участке. Эти данные войдут в PDF.</p></details>",
+      "css": ".ds-disclosure{color:var(--ink,#25241f);font-family:\"Golos Text\",system-ui,sans-serif;}.ds-disclosure>summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;min-height:2.75rem;padding-block:.625rem;color:var(--ink,#25241f);font-size:.875rem;font-weight:500;line-height:1.5;list-style:none;cursor:pointer;}.ds-disclosure>summary::-webkit-details-marker{display:none;}.ds-disclosure>summary::marker{content:\"\";}.ds-disclosure>summary::after{content:\"\";flex:none;width:.4375rem;height:.4375rem;margin-right:.25rem;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform var(--motion,160ms) var(--ease,cubic-bezier(.16,1,.3,1));}.ds-disclosure>summary:hover{background:var(--wash,#ede7d9);}.ds-disclosure>summary:active{background:var(--secondary-active,#dfd6c5);}.ds-disclosure[open]>summary{font-weight:600;}.ds-disclosure[open]>summary::after{transform:rotate(225deg);}.ds-disclosure>p{margin:.375rem 0 0;color:var(--muted,#696459);font-size:.875rem;line-height:1.6;}.ds-disclosure>summary:focus-visible{outline:3px solid var(--focus,#8f5d00);outline-offset:3px;}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:0ms!important;}}"
+    },
+    {
+      "name": "Previous-analysis warning",
+      "kind": "custom",
+      "refersTo": "warning-note",
+      "description": "Warns that an analysis belongs to previous photo or conditions.",
+      "html": "<p class=\"ds-warning\" role=\"status\">Разбор относится к предыдущему фото или условиям.</p>",
+      "css": ".ds-warning{margin:0;padding:.75rem;background:var(--warning-wash,#fff1cd);color:var(--warning,#775418);border:1px solid #c6ac6b;font-family:\"Golos Text\",system-ui,sans-serif;font-size:.875rem;line-height:1.6;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The architectural survey sheet",
+    "overview": "Warm paper, near-black ink, amber controls, and complete thin frames turn the survey into a compact working sheet. The photo and its conditions sit beside the analysis and report on a computer. On a phone they follow the same reading order in one column.\n\nThe user chose warm amber architectural references and a monochrome framed dashboard to replace the previous green identity. Keep readable Russian text, the EcoArch Assistant name, and Forma AI attribution. The product needs short actions and room for field notes, rather than a marketing page.",
+    "keyCharacteristics": [
+      "Warm ivory backgrounds with distinct source and report panels.",
+      "Flat title strips, thin rules, and almost square controls.",
+      "One locally hosted Cyrillic font with weight and size changes.",
+      "Short state feedback and one bounded result reveal."
+    ],
+    "rules": [
+      {
+        "name": "The action color rule",
+        "body": "Use amber for actions and the diagram's selected site area. Keep panels and long reading areas neutral.",
+        "section": "colors"
+      },
+      {
+        "name": "The shared frame rule",
+        "body": "Related workspace sections share one outer frame and an internal divider. Use full borders for separate sections such as the journal.",
+        "section": "layout"
+      }
+    ],
+    "dos": [
+      "Do use the local Golos Text family for readable Cyrillic throughout the interface.",
+      "Do keep photo conditions and report content in separate framed panels.",
+      "Do preserve the amber, ink, and paper hierarchy when adding controls.",
+      "Do keep focus outlines visible and respect reduced-motion preferences.",
+      "Do allow action rows, records, and long report text to wrap."
+    ],
+    "donts": [
+      "Don't restore the previous green visual identity.",
+      "Don't add shadows, rounded floating cards, or decorative motion to this flat framed system.",
+      "Don't use status colors as general panel decoration.",
+      "Don't let a decorative drawing delay access to photo input on a phone."
+    ]
+  }
+}
